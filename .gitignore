@@ -1,0 +1,3 @@
+# Your private exports never belong in git
+inbox_export/
+*.mbox
