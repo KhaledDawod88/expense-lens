@@ -1,0 +1,13 @@
+date,vendor,subject,amount,currency,category
+2026-10-03,GitHub,Your GitHub subscription receipt,4.00,USD,Software
+2026-10-05,Vodafone Egypt,Your monthly mobile bill,250.00,EGP,Telecom
+2026-10-11,Uber,Your trip receipt,85.50,EGP,Transport
+2026-10-14,Talabat,Order confirmation,320.00,EGP,Food
+2026-10-20,Contabo,VPS hosting invoice,6.99,USD,Cloud
+2026-10-25,Notion,Notion Plus renewal,8.00,USD,Software
+2026-11-02,GitHub,Your GitHub subscription receipt,4.00,USD,Software
+2026-11-05,Vodafone Egypt,Your monthly mobile bill,250.00,EGP,Telecom
+2026-11-09,Careem,Your ride receipt,92.00,EGP,Transport
+2026-11-13,Elmenus,Order confirmation,410.00,EGP,Food
+2026-11-18,Contabo,VPS hosting invoice,6.99,USD,Cloud
+2026-11-22,Starbucks,Payment receipt,140.00,EGP,Food
